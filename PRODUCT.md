@@ -36,7 +36,7 @@ A single maker's playground of small, odd, AI-era games — not a portal, not a 
 
 ## Evidence on Hand
 
-Four live games with OG images. No press, users counts, or testimonials — none may be invented.
+Live games, each with its own OG image. No press, users counts, or testimonials — none may be invented.
 
 ## Product Principles
 
